@@ -1,6 +1,6 @@
 # ResuMate
 
-A fast, free, evidence-grounded recruiter chatbot (Gemini-style UI) that compares your resume against a job description (JD), adapts advice to the company, company type, work type, role, and country, questions weak claims one at a time (text or voice), and rewrites bullets using **only** facts you provide.
+A fast, free, evidence-grounded recruiter chatbot that compares your resume against a job description , adapts advice to the company, company type, work type, role, and country, questions weak claims one at a time (text or voice), and rewrites bullets using **only** facts you provide.
 
 > **Core rule:** Never invent a number or a skill. Every number and known skill in a rewrite must appear in the original bullet or your answers.
 
