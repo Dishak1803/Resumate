@@ -1,0 +1,87 @@
+{
+  "work_type": {
+    "development": [
+      "Walk through a feature or API you built end-to-end and the tradeoff you made.",
+      "How do you debug a production bug you cannot reproduce locally?",
+      "Describe how you structure code reviews and unit tests before merging.",
+      "When would you optimize a slow query or endpoint vs caching the result?"
+    ],
+    "data": [
+      "How do you validate data quality before trusting a pipeline or dashboard?",
+      "Tell me about a messy dataset you cleaned and how it changed a decision.",
+      "How would you handle late-arriving or duplicate records in an ETL pipeline?",
+      "Explain a SQL query you optimized and what caused the original slowdown."
+    ],
+    "AI": [
+      "How do you evaluate an ML or LLM feature before shipping it to users?",
+      "What steps do you take to prevent hallucinations or data leakage in your pipeline?",
+      "When would you choose a deterministic rule or baseline model over an LLM?",
+      "Describe a failure case in a model or prompt you built and how you diagnosed it."
+    ],
+    "testing": [
+      "How do you decide what to automate vs test manually on a tight release schedule?",
+      "Walk through a tricky flaky test you stabilized and its root cause.",
+      "How do you test edge cases, bad inputs, and error handling for an API?",
+      "Describe a critical bug you caught before release and how you reproduced it."
+    ],
+    "cloud": [
+      "How do you design deployments so rollbacks are fast and low-risk?",
+      "Walk through how you monitor service health and alert on real user impact.",
+      "How do you keep cloud infrastructure costs predictable without hurting reliability?",
+      "Describe a CI/CD pipeline improvement that reduced manual release errors."
+    ],
+    "security": [
+      "How do you apply least-privilege access in an app or cloud environment?",
+      "Walk through the top authentication or injection risks you check in a code review.",
+      "How would you respond to a suspected credential leak in a repository?",
+      "Explain how you verify third-party dependencies for known vulnerabilities."
+    ],
+    "support": [
+      "Walk through how you triage multiple urgent customer issues at once.",
+      "How do you explain a technical root cause clearly to a non-technical stakeholder?",
+      "Tell me about a recurring issue you documented or automated away.",
+      "What steps do you take before escalating an unresolved production incident?"
+    ],
+    "other": [
+      "Walk through a project where you took ownership from vague goal to delivery.",
+      "Describe a time you had to learn a new tool quickly to unblock your team.",
+      "How do you measure whether your work actually helped end users?",
+      "Tell me about a mistake you made and what process change prevented a repeat."
+    ]
+  },
+  "company_type": {
+    "product": [
+      "Highlight long-term ownership: how you maintained, monitored, or improved a feature after launch."
+    ],
+    "service": [
+      "Emphasize client communication, clear documentation, and delivering reliably on agreed timelines."
+    ],
+    "consulting": [
+      "Show structured problem-solving: break ambiguous client problems into clear scope, options, and tradeoffs."
+    ],
+    "startup": [
+      "Stress speed with pragmatism: shipping small working slices, wearing multiple hats, and learning from feedback."
+    ],
+    "fintech": [
+      "Emphasize accuracy, auditability, idempotency, failure handling, and security around sensitive transactions."
+    ],
+    "healthcare": [
+      "Highlight data privacy, strict validation, reliability, and clear traceability of changes."
+    ],
+    "e-commerce": [
+      "Focus on user-facing reliability, latency under traffic spikes, and clean checkout/search flows."
+    ],
+    "manufacturing": [
+      "Emphasize process reliability, defect reduction, safety, and measurable operational consistency."
+    ],
+    "government": [
+      "Highlight accessibility, clear documentation, compliance, and verifiable standards."
+    ],
+    "research": [
+      "Emphasize experimental rigor, clean baselines, reproducible evaluation, and honest reporting of failure cases."
+    ],
+    "other": [
+      "Anchor every answer in specific actions you owned and verified outcomes — never vague team buzzwords."
+    ]
+  }
+}

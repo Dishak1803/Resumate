@@ -1,0 +1,32 @@
+services:
+  api:
+    build: .
+    container_name: resumate-api
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=sqlite:///./data_runtime/resumate.db
+      - USE_SENTENCE_TRANSFORMERS=false
+    volumes:
+      - resumate_db:/app/data_runtime
+    ports:
+      - "8000:8000"
+    command: ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    restart: unless-stopped
+
+  ui:
+    build: .
+    container_name: resumate-ui
+    env_file:
+      - .env
+    environment:
+      - API_BASE_URL=http://api:8000
+    ports:
+      - "8501:8501"
+    command: ["streamlit", "run", "ui/app.py", "--server.address", "0.0.0.0", "--server.port", "8501", "--server.headless", "true"]
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  resumate_db:

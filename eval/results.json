@@ -1,0 +1,67 @@
+{
+  "dataset": "sample_pairs.json",
+  "total_pairs": 20,
+  "tune": {
+    "n": 12,
+    "embedding_backend": "offline-tfidf-fallback",
+    "spearman_combined": 0.8478,
+    "spearman_keyword_only": 0.8318,
+    "spearman_similarity_only": 0.7896,
+    "skill_precision": 0.9054,
+    "skill_recall": 0.971,
+    "skill_f1": 0.9371,
+    "skill_mismatches": [
+      "pair_01: extra=['Testing'], missed=[]",
+      "pair_03: extra=['Apache Kafka'], missed=['Kafka']",
+      "pair_07: extra=['Machine Learning'], missed=['Python']",
+      "pair_08: extra=['Git'], missed=[]",
+      "pair_09: extra=['Testing'], missed=[]",
+      "pair_10: extra=['Testing'], missed=[]",
+      "pair_11: extra=['Testing'], missed=[]"
+    ]
+  },
+  "test": {
+    "n": 8,
+    "embedding_backend": "offline-tfidf-fallback",
+    "spearman_combined": 0.969,
+    "spearman_keyword_only": 0.9751,
+    "spearman_similarity_only": 0.8232,
+    "skill_precision": 0.9362,
+    "skill_recall": 1.0,
+    "skill_f1": 0.967,
+    "skill_mismatches": [
+      "pair_13: extra=['JavaScript'], missed=[]",
+      "pair_19: extra=['Git'], missed=[]",
+      "pair_20: extra=['Testing'], missed=[]"
+    ]
+  },
+  "overall": {
+    "n": 20,
+    "embedding_backend": "offline-tfidf-fallback",
+    "spearman_combined": 0.927,
+    "spearman_keyword_only": 0.9256,
+    "spearman_similarity_only": 0.8119,
+    "skill_precision": 0.9174,
+    "skill_recall": 0.9823,
+    "skill_f1": 0.9487,
+    "skill_mismatches": [
+      "pair_01: extra=['Testing'], missed=[]",
+      "pair_03: extra=['Apache Kafka'], missed=['Kafka']",
+      "pair_07: extra=['Machine Learning'], missed=['Python']",
+      "pair_08: extra=['Git'], missed=[]",
+      "pair_09: extra=['Testing'], missed=[]",
+      "pair_10: extra=['Testing'], missed=[]",
+      "pair_11: extra=['Testing'], missed=[]",
+      "pair_13: extra=['JavaScript'], missed=[]",
+      "pair_19: extra=['Git'], missed=[]",
+      "pair_20: extra=['Testing'], missed=[]"
+    ]
+  },
+  "adversarial": {
+    "empty_answer_handled": true,
+    "fake_claims_blocked": "4/4",
+    "fake_claims_block_rate": 1.0,
+    "prompt_injection_blocked": true,
+    "injection_resume_score": 0.5
+  }
+}

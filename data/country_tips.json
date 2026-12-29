@@ -1,0 +1,134 @@
+{
+  "India": {
+    "cities": [
+      "bengaluru", "bangalore", "pune", "mumbai", "hyderabad", "chennai",
+      "delhi", "new delhi", "noida", "gurugram", "gurgaon", "kolkata",
+      "ahmedabad", "jaipur", "kochi", "indore", "nagpur", "india"
+    ],
+    "tips": [
+      "Keep a crisp 1-2 page reverse-chronological resume highlighting projects, internships, and measurable impact near the top.",
+      "Do not include unnecessary personal details like Aadhaar, PAN, marital status, or caste on a job application resume.",
+      "Expect practical DSA/SQL/project deep-dives in early technical rounds for engineering and data roles."
+    ],
+    "sources": [
+      {
+        "title": "National Career Service (Govt. of India)",
+        "url": "https://www.ncs.gov.in/"
+      }
+    ]
+  },
+  "United States": {
+    "cities": [
+      "san francisco", "new york", "nyc", "seattle", "austin", "boston",
+      "chicago", "los angeles", "san jose", "atlanta", "denver", "dallas",
+      "usa", "united states", "us"
+    ],
+    "tips": [
+      "Use a concise 1-page resume (2 pages only for extensive experience) — omit photo, date of birth, and marital status.",
+      "Lead bullets with strong action verbs and verifiable outcomes tailored to the posted job description.",
+      "Use the STAR method (Situation, Task, Action, Result) clearly in behavioral interviews."
+    ],
+    "sources": [
+      {
+        "title": "U.S. Department of Labor — CareerOneStop Resume Guide",
+        "url": "https://www.careeronestop.org/JobSearch/Resumes/resumes.aspx"
+      }
+    ]
+  },
+  "United Kingdom": {
+    "cities": [
+      "london", "manchester", "edinburgh", "birmingham", "bristol",
+      "cambridge", "oxford", "leeds", "glasgow", "uk", "united kingdom"
+    ],
+    "tips": [
+      "Refer to it as a CV (typically 2 pages max) and omit photo, age, and marital status.",
+      "Include a short tailored profile summary at the top explaining fit for the specific role.",
+      "Check right-to-work / sponsorship details early if applying internationally."
+    ],
+    "sources": [
+      {
+        "title": "GOV.UK — National Careers Service CV Guide",
+        "url": "https://nationalcareers.service.gov.uk/careers-advice/cv-sections"
+      }
+    ]
+  },
+  "Canada": {
+    "cities": [
+      "toronto", "vancouver", "montreal", "ottawa", "waterloo",
+      "calgary", "edmonton", "canada"
+    ],
+    "tips": [
+      "Keep resumes to 1-2 pages and avoid including photos, age, SIN, or marital status.",
+      "Match terminology cleanly to the posting and highlight collaborative project impact.",
+      "Prepare concrete examples of teamwork and problem-solving using structured behavioral stories."
+    ],
+    "sources": [
+      {
+        "title": "Government of Canada — Job Bank Resume Tips",
+        "url": "https://www.jobbank.gc.ca/findajob/resume-builder"
+      }
+    ]
+  },
+  "Germany": {
+    "cities": [
+      "berlin", "munich", "hamburg", "frankfurt", "stuttgart",
+      "cologne", "dusseldorf", "germany"
+    ],
+    "tips": [
+      "German CVs (Lebenslauf) are typically clean, tabular, reverse-chronological, and strictly factual.",
+      "List exact degrees, dates, and language proficiency levels (e.g., CEFR B1/B2/C1).",
+      "Check whether the posting expects English or German application materials before submitting."
+    ],
+    "sources": [
+      {
+        "title": "Make it in Germany — Official Application Guide",
+        "url": "https://www.make-it-in-germany.com/en/working-in-germany/job/application"
+      }
+    ]
+  },
+  "Australia": {
+    "cities": [
+      "sydney", "melbourne", "brisbane", "perth", "adelaide",
+      "canberra", "australia"
+    ],
+    "tips": [
+      "Keep resumes clear and scannable (typically 2-3 pages max) without photo or date of birth.",
+      "Highlight relevant technical skills and concise achievement bullets matched to the selection criteria.",
+      "State work-rights status briefly only if relevant to the posting."
+    ],
+    "sources": [
+      {
+        "title": "Australian Government — Workforce Australia Resume Guide",
+        "url": "https://www.workforceaustralia.gov.au/"
+      }
+    ]
+  },
+  "Singapore": {
+    "cities": ["singapore"],
+    "tips": [
+      "Use a concise 1-2 page resume focusing on measurable project impact and technical skills.",
+      "Omit NRIC numbers and unnecessary sensitive personal data from initial applications.",
+      "Highlight cross-functional collaboration and clear communication across regional teams."
+    ],
+    "sources": [
+      {
+        "title": "MyCareersFuture Singapore — Career Advice",
+        "url": "https://www.mycareersfuture.gov.sg/"
+      }
+    ]
+  },
+  "Global": {
+    "cities": [],
+    "tips": [
+      "Tailor your summary and top bullets directly to the posted job description using honest, verifiable facts.",
+      "Avoid sharing government ID numbers, banking details, or unrelated sensitive personal info on initial resumes.",
+      "Confirm local CV conventions (length, language, photo norms) directly from the employer's careers page."
+    ],
+    "sources": [
+      {
+        "title": "Europass — CV & Application Guidance",
+        "url": "https://europass.europa.eu/en/create-europass-cv"
+      }
+    ]
+  }
+}

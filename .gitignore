@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+
+# Environment & secrets (NEVER commit API keys)
+.env
+.env.local
+*.key
+*.pem
+
+# User uploads, audio & generated reports (NEVER commit real resumes or audio)
+uploads/
+tmp_uploads/
+tmp_audio/
+*.pdf
+*.docx
+*.wav
+*.mp3
+*.m4a
+*.webm
+*.ogg
+!data/sample_*.pdf
+!data/sample_*.docx
+
+# Local database & caches
+*.db
+*.sqlite
+*.sqlite3
+faiss_index/
+cache/
+
+# Real resumes / private eval data
+eval/private/
+data/real_resumes/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,249 @@
+[
+  {
+    "id": "pair_01",
+    "split": "tune",
+    "domain": "backend",
+    "human_rating": 5,
+    "expected_jd_skills": ["Python", "FastAPI", "PostgreSQL", "Docker", "REST API", "Pytest"],
+    "resume_lines": [
+      "Built REST APIs in Python and FastAPI backed by PostgreSQL handling 2000 req/min.",
+      "Containerized microservices with Docker and wrote automated Pytest unit tests.",
+      "Reduced p95 query latency from 420ms to 110ms using composite SQL indexes."
+    ],
+    "jd": "Hiring a Backend Engineer with Python, FastAPI, PostgreSQL, REST APIs, Docker, and Pytest automated testing."
+  },
+  {
+    "id": "pair_02",
+    "split": "tune",
+    "domain": "backend",
+    "human_rating": 4,
+    "expected_jd_skills": ["Python", "Django", "PostgreSQL", "Redis", "Docker", "AWS"],
+    "resume_lines": [
+      "Developed Python Django web services with PostgreSQL and Redis caching.",
+      "Deployed backend workloads on AWS EC2 with Nginx reverse proxy.",
+      "Improved API uptime to 99.9% by adding retry queues and structured logging."
+    ],
+    "jd": "Looking for a Backend Developer skilled in Python, Django, PostgreSQL, Redis, Docker, and AWS."
+  },
+  {
+    "id": "pair_03",
+    "split": "tune",
+    "domain": "backend",
+    "human_rating": 2,
+    "expected_jd_skills": ["Java", "Spring Boot", "Kafka", "Kubernetes", "AWS"],
+    "resume_lines": [
+      "Built static landing pages using HTML, CSS, and JavaScript.",
+      "Created responsive portfolio layouts with Tailwind CSS and Figma."
+    ],
+    "jd": "Senior Backend Engineer: Java, Spring Boot, Apache Kafka, Kubernetes, and AWS cloud services."
+  },
+  {
+    "id": "pair_04",
+    "split": "tune",
+    "domain": "data",
+    "human_rating": 5,
+    "expected_jd_skills": ["SQL", "Python", "Pandas", "Power BI", "ETL", "Data Analysis"],
+    "resume_lines": [
+      "Built Python and Pandas ETL pipelines for daily sales data analysis across 4 regions.",
+      "Wrote complex SQL aggregations feeding interactive Power BI executive dashboards.",
+      "Reduced weekly reporting prep time by 6 hours through automated validation."
+    ],
+    "jd": "Data Analyst role requiring SQL, Python, Pandas, Power BI, ETL pipelines, and exploratory data analysis."
+  },
+  {
+    "id": "pair_05",
+    "split": "tune",
+    "domain": "data",
+    "human_rating": 3,
+    "expected_jd_skills": ["Python", "SQL", "Apache Spark", "Apache Airflow", "Snowflake", "dbt"],
+    "resume_lines": [
+      "Analyzed customer churn spreadsheets using Excel, SQL, and Python Pandas.",
+      "Created weekly matplotlib reports highlighting retention trends."
+    ],
+    "jd": "Data Engineer: Python, SQL, Apache Spark, Apache Airflow, Snowflake, and dbt modeling."
+  },
+  {
+    "id": "pair_06",
+    "split": "tune",
+    "domain": "AI",
+    "human_rating": 5,
+    "expected_jd_skills": ["Python", "PyTorch", "NLP", "Hugging Face", "RAG", "FAISS"],
+    "resume_lines": [
+      "Fine-tuned Hugging Face NLP transformers in PyTorch for ticket classification.",
+      "Built a RAG document assistant using FAISS vector search and Python FastAPI.",
+      "Evaluated model accuracy against a TF-IDF baseline on 500 labeled examples."
+    ],
+    "jd": "AI Engineer with Python, PyTorch, NLP, Hugging Face Transformers, RAG systems, and FAISS."
+  },
+  {
+    "id": "pair_07",
+    "split": "tune",
+    "domain": "AI",
+    "human_rating": 1,
+    "expected_jd_skills": ["Python", "TensorFlow", "Computer Vision", "Kubernetes", "MLflow"],
+    "resume_lines": [
+      "Assisted with customer support tickets and root cause documentation.",
+      "Maintained shift schedules and weekly incident summaries in Excel."
+    ],
+    "jd": "ML Engineer needed for TensorFlow Computer Vision training deployed via Kubernetes and MLflow."
+  },
+  {
+    "id": "pair_08",
+    "split": "tune",
+    "domain": "cloud",
+    "human_rating": 4,
+    "expected_jd_skills": ["AWS", "Docker", "Kubernetes", "Terraform", "CI/CD", "GitHub Actions"],
+    "resume_lines": [
+      "Managed AWS infrastructure using Terraform and deployed containerized services on Docker and Kubernetes.",
+      "Built CI/CD release workflows with GitHub Actions cutting deploy errors.",
+      "Monitored service uptime and memory usage on Linux servers."
+    ],
+    "jd": "DevOps / Cloud Engineer: AWS, Docker, Kubernetes, Terraform, CI/CD, and GitHub Actions."
+  },
+  {
+    "id": "pair_09",
+    "split": "tune",
+    "domain": "testing",
+    "human_rating": 5,
+    "expected_jd_skills": ["Playwright", "Selenium", "Pytest", "Python", "Postman", "CI/CD"],
+    "resume_lines": [
+      "Automated end-to-end UI regression suites with Playwright and Selenium in Python.",
+      "Created API testing collections in Postman and Pytest integrated into CI/CD pipelines.",
+      "Caught 18 blocking bugs prior to quarterly releases."
+    ],
+    "jd": "QA Automation Engineer experienced in Playwright, Selenium, Pytest, Python, Postman API testing, and CI/CD."
+  },
+  {
+    "id": "pair_10",
+    "split": "tune",
+    "domain": "security",
+    "human_rating": 4,
+    "expected_jd_skills": ["Security", "Penetration Testing", "OAuth", "Encryption", "SIEM", "Linux"],
+    "resume_lines": [
+      "Performed OWASP application security reviews and penetration testing for web APIs.",
+      "Configured OAuth2 JWT authentication and TLS encryption across Linux services.",
+      "Monitored security alerts and investigated incidents using Splunk SIEM."
+    ],
+    "jd": "Security Engineer: application security, penetration testing, OAuth2, TLS encryption, SIEM, and Linux."
+  },
+  {
+    "id": "pair_11",
+    "split": "tune",
+    "domain": "frontend",
+    "human_rating": 4,
+    "expected_jd_skills": ["React", "TypeScript", "JavaScript", "HTML", "CSS", "Jest"],
+    "resume_lines": [
+      "Built accessible React and TypeScript interfaces using HTML5 and CSS3.",
+      "Added Jest unit tests improving UI component reliability.",
+      "Migrated legacy JavaScript forms to typed React hooks."
+    ],
+    "jd": "Frontend Engineer skilled in React, TypeScript, JavaScript, HTML, CSS, and Jest testing."
+  },
+  {
+    "id": "pair_12",
+    "split": "tune",
+    "domain": "support",
+    "human_rating": 3,
+    "expected_jd_skills": ["Technical Support", "SQL", "Linux", "Jira", "REST API"],
+    "resume_lines": [
+      "Handled customer troubleshooting and root cause analysis for SaaS billing bugs.",
+      "Queried customer records using SQL and escalated bugs in Jira."
+    ],
+    "jd": "Technical Support Engineer: troubleshooting, SQL, Linux, Jira, and REST API debugging."
+  },
+  {
+    "id": "pair_13",
+    "split": "test",
+    "domain": "backend",
+    "human_rating": 5,
+    "expected_jd_skills": ["Node.js", "TypeScript", "Express.js", "MongoDB", "Docker", "REST API"],
+    "resume_lines": [
+      "Built REST APIs in Node.js, TypeScript, and Express.js backed by MongoDB.",
+      "Containerized backend services with Docker for reproducible staging builds."
+    ],
+    "jd": "Backend Node.js Engineer: Node.js, TypeScript, Express.js, MongoDB, Docker, and REST APIs."
+  },
+  {
+    "id": "pair_14",
+    "split": "test",
+    "domain": "data",
+    "human_rating": 4,
+    "expected_jd_skills": ["SQL", "Python", "Tableau", "Statistics", "Data Analysis"],
+    "resume_lines": [
+      "Conducted A/B testing and statistical analysis in Python and SQL.",
+      "Published Tableau dashboards tracking conversion funnel metrics."
+    ],
+    "jd": "Product Data Analyst: SQL, Python, Tableau, statistics, and data analysis."
+  },
+  {
+    "id": "pair_15",
+    "split": "test",
+    "domain": "AI",
+    "human_rating": 2,
+    "expected_jd_skills": ["Python", "LLM", "RAG", "LangChain", "FastAPI", "Docker"],
+    "resume_lines": [
+      "Designed marketing mockups in Figma and wrote blog posts.",
+      "Used Excel to track campaign schedules."
+    ],
+    "jd": "GenAI Engineer: Python, LLM, RAG, LangChain, FastAPI, and Docker."
+  },
+  {
+    "id": "pair_16",
+    "split": "test",
+    "domain": "cloud",
+    "human_rating": 3,
+    "expected_jd_skills": ["Azure", "Kubernetes", "Terraform", "Docker", "Prometheus", "Grafana"],
+    "resume_lines": [
+      "Deployed Flask apps inside Docker containers on Linux VMs.",
+      "Set up basic Grafana dashboards to inspect CPU spikes."
+    ],
+    "jd": "Site Reliability Engineer: Azure, Kubernetes, Terraform, Docker, Prometheus, and Grafana."
+  },
+  {
+    "id": "pair_17",
+    "split": "test",
+    "domain": "testing",
+    "human_rating": 1,
+    "expected_jd_skills": ["Cypress", "JavaScript", "Playwright", "CI/CD", "Postman"],
+    "resume_lines": [
+      "Managed inventory counts and supplier spreadsheets in a warehouse."
+    ],
+    "jd": "QA Engineer with Cypress, JavaScript, Playwright, CI/CD, and Postman."
+  },
+  {
+    "id": "pair_18",
+    "split": "test",
+    "domain": "mobile",
+    "human_rating": 5,
+    "expected_jd_skills": ["Flutter", "Android", "REST API", "Git", "SQLite"],
+    "resume_lines": [
+      "Built cross-platform mobile apps in Flutter and Android with offline SQLite storage.",
+      "Integrated REST APIs and managed releases via Git."
+    ],
+    "jd": "Mobile Developer: Flutter, Android, REST API integration, Git, and SQLite."
+  },
+  {
+    "id": "pair_19",
+    "split": "test",
+    "domain": "backend",
+    "human_rating": 3,
+    "expected_jd_skills": ["Python", "FastAPI", "PostgreSQL", "Redis", "Kubernetes", "GitHub Actions"],
+    "resume_lines": [
+      "Developed Python FastAPI services using PostgreSQL.",
+      "Used Git and GitHub for collaborative branch reviews."
+    ],
+    "jd": "Python Backend Developer: Python, FastAPI, PostgreSQL, Redis, Kubernetes, and GitHub Actions."
+  },
+  {
+    "id": "pair_20",
+    "split": "test",
+    "domain": "security",
+    "human_rating": 2,
+    "expected_jd_skills": ["Security", "Penetration Testing", "SIEM", "Encryption", "AWS"],
+    "resume_lines": [
+      "Created React dashboards and styled CSS tables for internal admin portals.",
+      "Used Git for version control."
+    ],
+    "jd": "Cybersecurity Analyst: application security, penetration testing, SIEM, encryption, and AWS."
+  }
+]
